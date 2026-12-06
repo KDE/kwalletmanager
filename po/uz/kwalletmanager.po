@@ -2,45 +2,46 @@
 #
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwalletmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-31 00:55+0000\n"
-"PO-Revision-Date: 2006-12-17 13:39+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Nurali Abdurahmonov"
+msgstr "Nurali Abdurahmonov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "mavnur@gmail.com"
+msgstr "mavnur@gmail.com, idiyevmh@gmail.com"
 
 #: allyourbase.cpp:215
 #, kde-format
 msgid "An entry by the name '%1' already exists. Would you like to continue?"
-msgstr "'%1' nomli maʼlumot allaqachon mavjud. Davom etishni istaysizmi?"
+msgstr "'%1' nomli maʼlumot allaqaçon mavjud. Davom etişni istaysizmi?"
 
 #: allyourbase.cpp:240
 #, kde-format
 msgid "A folder by the name '%1' already exists.  What would you like to do?"
-msgstr "'%1' nomli jild allaqachon mavjud. Nima qilishni istaysiz?"
+msgstr "'%1' nomli jild allaqaçon mavjud. Nima qilişni istaysiz?"
 
 #: allyourbase.cpp:243
-#, fuzzy, kde-format
+#, kde-format
 msgid "Replace"
-msgstr "&Almashtirish"
+msgstr "Almaştiriş"
 
 #: allyourbase.cpp:349
 #, kde-format
@@ -50,12 +51,12 @@ msgstr "Jildlar"
 #: allyourbase.cpp:382
 #, kde-format
 msgid "An unexpected error occurred trying to drop the item"
-msgstr "Tortib tashlashda kutilmagan xato roʻy berdi"
+msgstr "Tortib taşlaşda kutilmagan xato röy berdi"
 
 #: allyourbase.cpp:457
 #, kde-format
 msgid "An unexpected error occurred trying to drop the entry"
-msgstr "Tortib tashlashda kutilmagan xato roʻy berdi"
+msgstr "Tortib taşlaşda kutilmagan xato röy berdi"
 
 #: allyourbase.cpp:482
 #, kde-format
@@ -63,44 +64,43 @@ msgid ""
 "An unexpected error occurred trying to delete the original folder, but the "
 "folder has been copied successfully"
 msgstr ""
-"Asl jildni olib tashlashda xato roʻy berdi, lekin jilddan nusxa "
-"muvaffaqiyatli olindi"
+"Asl jildni olib taşlaşda xato röy berdi, lekin jilddan nusxa muvaffaqiyatli "
+"olindi"
 
 #. i18n: ectx: property (text), widget (QPushButton, _allowOnce)
 #: kbetterthankdialogbase.ui:43
 #, kde-format
 msgid "&Replace"
-msgstr "&Almashtirish"
+msgstr "&Almaştiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, _allowAlways)
 #: kbetterthankdialogbase.ui:53
 #, kde-format
 msgid "Replace &All"
-msgstr "Ha&mmasini almashtirish"
+msgstr "Hammasini &almaştiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, _deny)
 #: kbetterthankdialogbase.ui:60
 #, kde-format
 msgid "&Skip"
-msgstr "Oʻ&tkazib yuborish"
+msgstr "Ö&tkazib yuboriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, _denyForever)
 #: kbetterthankdialogbase.ui:67
 #, kde-format
 msgid "Skip A&ll"
-msgstr "Hammasini oʻtka&zib yuborish"
+msgstr "Hammasini ötka&zib yuboriş"
 
 #: kwalleteditor.cpp:96
 #, kde-format
 msgid "Search"
-msgstr ""
+msgstr "Qidiriş"
 
 #: kwalleteditor.cpp:106
-#, fuzzy, kde-format
-#| msgid "&Show values"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Show values"
-msgstr "Qiymatlarni &koʻrsatish"
+msgstr "&Qiymatlarni körsating"
 
 #: kwalleteditor.cpp:212
 #, kde-format
@@ -110,23 +110,22 @@ msgstr "&Yangi jild..."
 #: kwalleteditor.cpp:216
 #, kde-format
 msgid "&Delete Folder"
-msgstr "Ji&ldni oʻchirish"
+msgstr "Ji&ldni öçiriş"
 
 #: kwalleteditor.cpp:219
 #, kde-format
 msgid "&Import XML..."
-msgstr "XML'ni &import qilish"
+msgstr "XML'ni &import qiliş"
 
 #: kwalleteditor.cpp:223
-#, fuzzy, kde-format
-#| msgid "&Import XML..."
+#, kde-format
 msgid "&Export as XML..."
-msgstr "XML'ni &import qilish"
+msgstr "XML sifatida &eksport qiliş..."
 
 #: kwalleteditor.cpp:227
 #, kde-format
 msgid "&Copy"
-msgstr ""
+msgstr "&Nusxalaş"
 
 #: kwalleteditor.cpp:232
 #, kde-format
@@ -136,39 +135,37 @@ msgstr "Ya&ngi..."
 #: kwalleteditor.cpp:237
 #, kde-format
 msgid "&Rename"
-msgstr "&Nomini oʻzgartirish"
+msgstr "&Qayta nomlaş"
 
 #: kwalleteditor.cpp:242 kwalletpopup.cpp:50
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Delete"
-msgstr "Ji&ldni oʻchirish"
+msgstr "&Öçiriş"
 
 #: kwalleteditor.cpp:247
-#, fuzzy, kde-format
-#| msgid "Show &Contents"
+#, kde-format
 msgid "Always show contents"
-msgstr "Tarkibini &koʻrsatish"
+msgstr "Tarkibini doim körsatiş"
 
 #: kwalleteditor.cpp:251
-#, fuzzy, kde-format
-#| msgid "Hide &Contents"
+#, kde-format
 msgid "Always hide contents"
-msgstr "Tarkibini &bekitish"
+msgstr "Tarkibini doim yaşiriş"
 
 #: kwalleteditor.cpp:360
 #, kde-format
 msgid "Passwords"
-msgstr "Maxfiy soʻzlar"
+msgstr "Maxfiy sözlar"
 
 #: kwalleteditor.cpp:361
 #, kde-format
 msgid "Maps"
-msgstr ""
+msgstr "Xaritalar"
 
 #: kwalleteditor.cpp:362
 #, kde-format
 msgid "Binary Data"
-msgstr ""
+msgstr "Binar maʼlumotlar"
 
 #: kwalleteditor.cpp:363
 #, kde-format
@@ -178,12 +175,12 @@ msgstr "Nomaʼlum"
 #: kwalleteditor.cpp:405
 #, kde-format
 msgid "Are you sure you wish to delete the folder '%1' from the wallet?"
-msgstr "Rostdan qopchiqdan '%1' nomli jildni oʻchirishni istaysizmi?"
+msgstr "Rostdan hamyondan '%1' nomli jildni öçirişni istaysizmi?"
 
 #: kwalleteditor.cpp:411
 #, kde-format
 msgid "Error deleting folder."
-msgstr "Jildni oʻchirishda xato roʻy berdi."
+msgstr "Jildni öçirişda xato röy berdi."
 
 #: kwalleteditor.cpp:430
 #, kde-format
@@ -193,29 +190,28 @@ msgstr "Yangi jild"
 #: kwalleteditor.cpp:430
 #, kde-format
 msgid "Please choose a name for the new folder:"
-msgstr "Iltimos yangi jild uchun nom tanlang:"
+msgstr "Iltimos yangi jild uçun nom tanlang:"
 
 #: kwalleteditor.cpp:438
 #, kde-format
 msgid "Sorry, that folder name is in use. Try again?"
 msgstr ""
-"Uzr, jild nomi allaqachon foydalanishda. Boshqadan urinib koʻrishni "
-"istaysizmi?"
+"Uzr, jild nomi allaqaçon foydalanişda. Boşqadan urinib körişni istaysizmi?"
 
 #: kwalleteditor.cpp:440 kwalleteditor.cpp:802
 #, kde-format
 msgid "Try Again"
-msgstr "Urinib koʻrish"
+msgstr "Urinib köriş"
 
 #: kwalleteditor.cpp:441 kwalleteditor.cpp:803 kwalletmanager.cpp:357
 #, kde-format
 msgid "Do Not Try"
-msgstr "Urinib koʻrilmasin"
+msgstr "Urinib körilmasin"
 
 #: kwalleteditor.cpp:480
 #, kde-format
 msgid "Error saving entry. Error code: %1"
-msgstr "Yozuvni saqlashda xato roʻy berdi. Xato kodi: %1"
+msgstr "Yozuvni saqlaşda xato röy berdi. Xato kodi: %1"
 
 #: kwalleteditor.cpp:502
 #, kde-format
@@ -223,21 +219,23 @@ msgid ""
 "The contents of the current item has changed.\n"
 "Do you want to save changes?"
 msgstr ""
+"Joriy element tarkibi özgardi.\n"
+"Özgarişlarni saqlaşni xohlaysizmi?"
 
 #: kwalleteditor.cpp:555 kwalleteditor.cpp:885
 #, kde-format
 msgid "Password: %1"
-msgstr "Maxfiy soʻz: %1"
+msgstr "Maxfiy söz: %1"
 
 #: kwalleteditor.cpp:571 kwalleteditor.cpp:887
 #, kde-format
 msgid "Name-Value Map: %1"
-msgstr ""
+msgstr "Nom-Qiymat Xaritasi: %1"
 
 #: kwalleteditor.cpp:581 kwalleteditor.cpp:889
 #, kde-format
 msgid "Binary Data: %1"
-msgstr ""
+msgstr "Binar maʼlumotlar: %1"
 
 #: kwalleteditor.cpp:791
 #, kde-format
@@ -247,53 +245,52 @@ msgstr "Yangi yozuv"
 #: kwalleteditor.cpp:791
 #, kde-format
 msgid "Please choose a name for the new entry:"
-msgstr "Iltimos yangi yozuv uchun nom tanlang:"
+msgstr "Iltimos yangi yozuv uçun nom tanlang:"
 
 #: kwalleteditor.cpp:800
 #, kde-format
 msgid "Sorry, that entry already exists. Try again?"
-msgstr ""
-"Uzr, ushbu yozuv allaqachon mavjud. Boshqadan urinib koʻrishni istaysizmi?"
+msgstr "Uzr, uşbu yozuv allaqaçon mavjud. Boşqadan urinib körişni istaysizmi?"
 
 #: kwalleteditor.cpp:820 kwalleteditor.cpp:829
 #, kde-format
 msgid "An unexpected error occurred trying to add the new entry"
-msgstr "Yangi yozuv qoʻshilayotganda kutilmagan xato roʻy berdi."
+msgstr "Yangi yozuv qöşilayotganda kutilmagan xato röy berdi."
 
 #: kwalleteditor.cpp:881
 #, kde-format
 msgid "An unexpected error occurred trying to rename the entry"
-msgstr "Yozuvning nomi oʻzgartirilayotganda kutilmagan xato roʻy berdi."
+msgstr "Yozuvning nomi özgartirilayotganda kutilmagan xato röy berdi."
 
 #: kwalleteditor.cpp:902
 #, kde-format
 msgid "Are you sure you wish to delete the item '%1'?"
-msgstr "Rostdan '%1' yozuvni oʻchirishni istaysizmi?"
+msgstr "Rostdan '%1' yozuvni öçirişni istaysizmi?"
 
 #: kwalleteditor.cpp:906
 #, kde-format
 msgid "An unexpected error occurred trying to delete the entry"
-msgstr "Yozuv oʻchirilayotganda kutilmagan xato roʻy berdi."
+msgstr "Yozuv öçirilayotganda kutilmagan xato röy berdi."
 
 #: kwalleteditor.cpp:934
 #, kde-format
 msgid "Unable to open the requested wallet."
-msgstr "Soʻralgan qopchiqni ochib boʻlmadi."
+msgstr "Söralgan hamyonni oçib bölmadi."
 
 #: kwalleteditor.cpp:982
 #, kde-format
 msgid "Unable to access XML file '<b>%1</b>'."
-msgstr "'<b>%1</b>' XML fayliga murojaat qilib boʻlmadi."
+msgstr "'<b>%1</b>' XML fayliga murojaat qilib bölmadi."
 
 #: kwalleteditor.cpp:988
 #, kde-format
 msgid "Error reading XML file '<b>%1</b>' for input."
-msgstr "'<b>%1</b>' XML faylni oʻqishda xato roʻy berdi."
+msgstr "'<b>%1</b>' XML faylni öqişda xato röy berdi."
 
 #: kwalleteditor.cpp:994
 #, kde-format
 msgid "Error: XML file does not contain a wallet."
-msgstr "Xato: XML fayli tarkibida qopchiq mavjud emas."
+msgstr "Xato: XML fayli tarkibida hamyon mavjud emas."
 
 #: kwalleteditor.cpp:1024
 #, kde-format
@@ -301,14 +298,13 @@ msgid ""
 "Folder '<b>%1</b>' already contains an entry '<b>%2</b>'.  Do you wish to "
 "replace it?"
 msgstr ""
-"'<b>%1</b>' jildida '<b>%2</b>' yozuvi allaqachon mavjud. Uni almashtirishni "
+"'<b>%1</b>' jildida '<b>%2</b>' yozuvi allaqaçon mavjud. Uni almaştirişni "
 "istaysizmi?"
 
 #: kwalleteditor.cpp:1147
-#, fuzzy, kde-format
-#| msgid "Unable to access wallet '<b>%1</b>'."
+#, kde-format
 msgid "Unable to store to '<b>%1</b>'."
-msgstr "'<b>%1</b>' qopchigʻiga murojaat qilib boʻlmadi."
+msgstr "'<b>%1</b>' hamyoniga murojaat qilib bölmadi."
 
 #: kwalletmanager.cpp:63
 #, kde-format
@@ -316,56 +312,54 @@ msgid ""
 "The KDE Wallet system is not enabled. Do you want me to enable it? If not, "
 "the KWalletManager will quit as it cannot work without reading the wallets."
 msgstr ""
+"KDE Wallet tizimi yoqilmagan. Uni yoqişimni xohlaysizmi? Agar yöq bölsa, "
+"walletlarni öqimasdan işlay olmasligi sababli KWalletManager çiqib ketadi."
 
 #: kwalletmanager.cpp:92 kwalletmanager.cpp:99 kwalletmanager.cpp:226
 #: kwalletmanager.cpp:291
-#, fuzzy, kde-format
-#| msgid "KDE Wallet Manager"
+#, kde-format
 msgid "Wallet"
-msgstr "KDE qopchiq boshqaruvchisi"
+msgstr "Hamyon"
 
 #: kwalletmanager.cpp:92 kwalletmanager.cpp:291
-#, fuzzy, kde-format
-#| msgid "KDE Wallet: No wallets open."
+#, kde-format
 msgid "No wallets open."
-msgstr "KDE qopchiq: Ochiq qopchiqlar yoʻq."
+msgstr "Oçiq hamyonlar yöq."
 
 #: kwalletmanager.cpp:99 kwalletmanager.cpp:226
-#, fuzzy, kde-format
-#| msgid "KDE Wallet: A wallet is open."
+#, kde-format
 msgid "A wallet is open."
-msgstr "KDE qopchiq: Qopchiq ochiq."
+msgstr "Hamyon oçiq."
 
 #: kwalletmanager.cpp:145 kwalletpopup.cpp:27
 #, kde-format
 msgid "&New Wallet..."
-msgstr "&Yangi qopchiq"
+msgstr "&Yangi hamyon..."
 
 #: kwalletmanager.cpp:150
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgid "&Delete Wallet..."
-msgstr "Yangi qopchiq"
+msgstr "&Hamyonni öçiriş"
 
 #: kwalletmanager.cpp:155
 #, kde-format
 msgid "Export as encrypted"
-msgstr ""
+msgstr "Şifrlangan holda eksport"
 
 #: kwalletmanager.cpp:160
 #, kde-format
 msgid "&Import encrypted"
-msgstr ""
+msgstr "&Şifrlangan import"
 
 #: kwalletmanager.cpp:165
 #, kde-format
 msgid "Configure &Wallet..."
-msgstr "Qopchiqni &moslash"
+msgstr "Hamyonni &moslaş"
 
 #: kwalletmanager.cpp:173
 #, kde-format
 msgid "Close &All Wallets"
-msgstr "Hamma qo&pchiqlarni yopish"
+msgstr "&Barça hamyonlarni yopiş"
 
 #: kwalletmanager.cpp:260 walletcontrolwidget.cpp:95
 #, kde-format
@@ -373,13 +367,13 @@ msgid ""
 "Unable to close wallet cleanly. It is probably in use by other applications. "
 "Do you wish to force it closed?"
 msgstr ""
-"Kopchiqni xatosiz yopib boʻlmaydi. Uni boshqa dasturlar ishlatayotganga "
-"oʻxshaydi. Majburiy yopishni istaysizmi?"
+"Hamyonni yopib bölmayapti. Ehtimol u boşqa ilovalar tomonidan işlatilmoqda. "
+"Uni majburan yopmoqçimisiz?"
 
 #: kwalletmanager.cpp:262 walletcontrolwidget.cpp:97
 #, kde-format
 msgid "Force Closure"
-msgstr "Majburiy yopish"
+msgstr "Majburiy yopiş"
 
 #: kwalletmanager.cpp:263 walletcontrolwidget.cpp:98
 #, kde-format
@@ -389,135 +383,133 @@ msgstr "Majburiy yopilmasin"
 #: kwalletmanager.cpp:267 walletcontrolwidget.cpp:102
 #, kde-format
 msgid "Unable to force the wallet closed. Error code was %1."
-msgstr "Qopchiqni majburiy yopib boʻlmadi. Xato kodi: %1."
+msgstr "Hamyonni majburiy yopib bölmadi. Xato kodi: %1."
 
 #: kwalletmanager.cpp:283
 #, kde-format
 msgid "Error opening wallet %1."
-msgstr "'%1' qopchigʻini ochishda xato roʻy berdi."
+msgstr "'%1' qopçiğini oçişda xato röy berdi."
 
 #: kwalletmanager.cpp:320
 #, kde-format
 msgid "Please choose a name for the new wallet:"
-msgstr "Iltimos yangi qopchiq uchun nom tanlang:"
+msgstr "Iltimos yangi hamyon uçun nom tanlang:"
 
 #: kwalletmanager.cpp:329
-#, fuzzy, kde-format
-#| msgid "New Wallet"
+#, kde-format
 msgctxt "@title:window"
 msgid "New Wallet"
-msgstr "Yangi qopchiq"
+msgstr "Yangi hamyon"
 
 #: kwalletmanager.cpp:348
 #, kde-format
 msgid "Empty name is not supported. Please select a new one."
-msgstr ""
+msgstr "Böş nom qöllab-quvvatlanmaydi. Iltimos, yangi birini tanlang."
 
 #: kwalletmanager.cpp:348
 #, kde-format
 msgid "Create new wallet"
-msgstr ""
+msgstr "Yangi hamyon yarating"
 
 #: kwalletmanager.cpp:354
 #, kde-format
 msgid "Sorry, that wallet already exists. Try a new name?"
 msgstr ""
-"Uzr, bunday qopchiq allaqachon mavjud. Boshqadan urinib koʻrishni istaysizmi?"
+"Uzr, bunday hamyon allaqaçon mavjud. Boşqadan urinib körişni istaysizmi?"
 
 #: kwalletmanager.cpp:356
 #, kde-format
 msgid "Try New"
-msgstr "Urinib koʻrish"
+msgstr "Urinib köriş"
 
 #: kwalletmanager.cpp:382
 #, kde-format
 msgid "Are you sure you wish to delete the wallet '%1'?"
-msgstr "Rostdan '%1' qopchigʻini oʻchirishni istaysizmi?"
+msgstr "Rostdan '%1' qopçiğini öçirişni istaysizmi?"
 
 #: kwalletmanager.cpp:388
 #, kde-format
 msgid "Unable to delete the wallet. Error code was %1."
-msgstr "Kopchiqni oʻchirib boʻlmadi. Xato kodi: %1."
+msgstr "Kopçiqni öçirib bölmadi. Xato kodi: %1."
 
 #: kwalletmanager.cpp:435
-#, fuzzy, kde-format
-#| msgid "A wallet name"
+#, kde-format
 msgid "File name"
-msgstr "Qopchiqning nomi"
+msgstr "Fayl nomi"
 
 #: kwalletmanager.cpp:435 kwalletmanager.cpp:453
 #, kde-format
 msgid "Tar archive (*.tar)"
-msgstr ""
+msgstr "Tar arxiv (*.tar)"
 
 #: kwalletmanager.cpp:442
 #, kde-format
 msgid "Failed to open file for writing"
-msgstr ""
+msgstr "Yoziş uçun faylni oçiş mumkin bölmadi"
 
 #: kwalletmanager.cpp:453
 #, kde-format
 msgid "Select file"
-msgstr ""
+msgstr "Faylni tanlaş"
 
 #: kwalletmanager.cpp:463
 #, kde-format
 msgid "Failed to open file"
-msgstr ""
+msgstr "Fayllarni oçiş muvaffaqiyatsiz böldi"
 
 #: kwalletmanager.cpp:475
 #, kde-format
 msgid "Wallet named %1 already exists, Operation aborted"
-msgstr ""
+msgstr "%1 nomli hamyon allaqaçon mavjud, amaliyot bekor qilindi"
 
 #: kwalletmanager.cpp:481
 #, kde-format
 msgid "Failed to copy files"
-msgstr ""
+msgstr "Fayllarni nusxalaş muvaffaqiyatsiz böldi"
 
 #: kwalletmanager.cpp:493 walletcontrolwidget.cpp:85
 #, kde-format
 msgid "Ignore unsaved changes?"
-msgstr ""
+msgstr "Saqlanmagan özgarişlarni eʼtiborsiz qoldiriş?"
 
 #: kwalletmanager.cpp:493 walletcontrolwidget.cpp:85
 #, kde-format
 msgid "Ignore"
-msgstr ""
+msgstr "Eʼtibor berilmasin"
 
 #. i18n: ectx: Menu (file)
 #: kwalletmanager.rc:4
 #, kde-format
 msgid "&File"
-msgstr ""
+msgstr "&Fayl"
 
 #. i18n: ectx: Menu (settings)
 #: kwalletmanager.rc:16
 #, kde-format
 msgid "&Settings"
-msgstr ""
+msgstr "&Moslamalar"
 
 #. i18n: ectx: Menu (help)
 #: kwalletmanager.rc:19
 #, kde-format
 msgid "&Help"
-msgstr ""
+msgstr "&Yordam"
 
 #: kwalletmanagerwidget.cpp:222
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "An error occurred when connecting to the KWallet service:<nl/>%1"
-msgstr ""
+msgstr "KWallet xizmatiga ulanayotganda xato yuz berdi:<nl/>%1"
 
 #: kwalletpopup.cpp:32 walletcontrolwidget.cpp:67
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Open..."
-msgstr "Ya&ngi..."
+msgstr "&Oçiş..."
 
 #: kwalletpopup.cpp:38
 #, kde-format
 msgid "Change &Password..."
-msgstr "&Maxfiy soʻzni oʻzgartirish"
+msgstr "&Parolni özgartiriş..."
 
 #: kwmapeditor.cpp:133
 #, kde-format
@@ -530,144 +522,136 @@ msgid "Value"
 msgstr "Qiymat"
 
 #: kwmapeditor.cpp:151 kwmapeditor.cpp:200
-#, fuzzy, kde-format
-#| msgid "New Entry"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete Entry"
-msgstr "Yangi yozuv"
+msgstr "Yozuvni öçiriş"
 
 #: kwmapeditor.cpp:220
 #, kde-format
 msgid "&New Entry"
-msgstr "Yan&gi yozuv"
+msgstr "&Yangi kiritiş"
 
 #: main.cpp:26
-#, fuzzy, kde-format
-#| msgid "KDE Wallet Manager"
+#, kde-format
 msgid "Wallet Manager"
-msgstr "KDE qopchiq boshqaruvchisi"
+msgstr "Hamyon boşqaruvçisi"
 
 #: main.cpp:28
 #, kde-format
 msgid "KDE Wallet Management Tool"
-msgstr "KDE uchun qopchiq boshqarish dasturi"
+msgstr "KDE uçun hamyon boşqariş dasturi"
 
 #: main.cpp:30
 #, kde-format
 msgid "Copyright ©2013–2017, KWallet Manager authors"
-msgstr ""
+msgstr "Mualliflik huquqi ©2013–2017, KWallet Manager mualliflari"
 
 #: main.cpp:34
 #, kde-format
 msgctxt "@info:credit"
 msgid "Valentin Rusu"
-msgstr ""
+msgstr "Valentin Rusu"
 
 #: main.cpp:34
 #, kde-format
 msgid "Former Maintainer, user interface refactoring"
-msgstr ""
+msgstr "Sobiq texnik qöllab-quvvatlovçi, foydalanuvçi interfeysini qayta işlaş"
 
 #: main.cpp:35
-#, fuzzy, kde-format
-#| msgid "(c) 2003,2004 George Staikos"
+#, kde-format
 msgctxt "@info:credit"
 msgid "George Staikos"
-msgstr "(C) 2003,2004 Jorj Staykos (George Staikos)"
+msgstr "(C) 2004, Jorj Staykos (George Staikos)"
 
 #: main.cpp:35
-#, fuzzy, kde-format
-#| msgid "Primary author and maintainer"
+#, kde-format
 msgid "Original author and former maintainer"
-msgstr "Muallif va taʼminlovchi"
+msgstr "Muallif va taʼminlovçi"
 
 #: main.cpp:36
 #, kde-format
 msgctxt "@info:credit"
 msgid "Michael Leupold"
-msgstr ""
+msgstr "Maykl Lyupold"
 
 #: main.cpp:36
-#, fuzzy, kde-format
-#| msgid "Primary author and maintainer"
+#, kde-format
 msgid "Developer and former maintainer"
-msgstr "Muallif va taʼminlovchi"
+msgstr "Muallif va taʼminlovçi"
 
 #: main.cpp:37
 #, kde-format
 msgctxt "@info:credit"
 msgid "Isaac Clerencia"
-msgstr ""
+msgstr "Isaak Clerensiya"
 
 #: main.cpp:37
 #, kde-format
 msgid "Developer"
-msgstr "Tuzuvchi"
+msgstr "Dasturçi"
 
 #: main.cpp:44
 #, kde-format
 msgid "Ignored, for compatibility"
-msgstr ""
+msgstr "Moslik uçun eʼtiborsiz qoldirildi"
 
 #: main.cpp:47
 #, kde-format
 msgid "For use by kwalletd only"
-msgstr "Faqat kwalletd demoni qoʻllashi uchun"
+msgstr "Faqat kwalletd qöllaşi uçun"
 
 #: main.cpp:48
 #, kde-format
 msgid "A wallet name"
-msgstr "Qopchiqning nomi"
+msgstr "hamyonning nomi"
 
 #: revokeauthbutton.cpp:16
 #, kde-format
 msgid "Revoke Authorization"
-msgstr ""
+msgstr "Ruxsatni bekor qiliş"
 
 #: walletcontrolwidget.cpp:54
 #, kde-format
 msgid "&Close"
-msgstr ""
+msgstr "&Yopiş"
 
 #: walletcontrolwidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "KDE Wallet: A wallet is open."
+#, kde-format
 msgctxt ""
 "the 'kdewallet' is currently open (e.g. %1 will be replaced with current "
 "wallet name)"
 msgid "The '%1' wallet is currently open."
-msgstr "KDE qopchiq: Qopchiq ochiq."
+msgstr "'%1' hamyoni hozirda oçiq."
 
 #: walletcontrolwidget.cpp:76
-#, fuzzy, kde-format
-#| msgid "KDE Wallet: A wallet is open."
+#, kde-format
 msgid "The wallet is currently closed."
-msgstr "KDE qopchiq: Qopchiq ochiq."
+msgstr "Hozirda hamyon yopiq."
 
 #. i18n: ectx: property (text), widget (KSqueezedTextLabel, _stateLabel)
 #: walletcontrolwidget.ui:31
 #, kde-format
 msgid "KSqueezedTextLabel"
-msgstr ""
+msgstr "KSqueezedTextLabel"
 
 #. i18n: ectx: property (text), widget (QPushButton, _openClose)
 #: walletcontrolwidget.ui:54
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open..."
-msgstr "Ya&ngi..."
+msgstr "Oçiş..."
 
 #. i18n: ectx: property (text), widget (QPushButton, _changePassword)
 #: walletcontrolwidget.ui:61
-#, fuzzy, kde-format
-#| msgid "Change &Password..."
+#, kde-format
 msgid "Change Password..."
-msgstr "&Maxfiy soʻzni oʻzgartirish"
+msgstr "Parolni özgartiriş..."
 
 #. i18n: ectx: property (text), widget (QToolButton, _hideContents)
 #: walletwidget.ui:159
 #, kde-format
 msgid "Hide &Contents"
-msgstr "Tarkibini &bekitish"
+msgstr "Tarkibini &bekitiş"
 
 #. i18n: ectx: property (text), widget (QToolButton, _copyShownContents)
 #. i18n: ectx: property (text), widget (QToolButton, _copyHiddenContents)
@@ -675,88 +659,23 @@ msgstr "Tarkibini &bekitish"
 #, kde-format
 msgctxt "@action:button Copy the password to the clipboard"
 msgid "Co&py"
-msgstr ""
+msgstr "&Nusxalaş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, _binaryViewShow)
 #. i18n: ectx: property (text), widget (QToolButton, _showContents)
 #: walletwidget.ui:218 walletwidget.ui:266
 #, kde-format
 msgid "Show &Contents"
-msgstr "Tarkibini &koʻrsatish"
+msgstr "Tarkibini &körsatiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, _undoChanges)
 #: walletwidget.ui:350
 #, kde-format
 msgid "&Undo"
-msgstr ""
+msgstr "&Bekor qiliş"
 
 #. i18n: ectx: property (text), widget (QPushButton, _saveChanges)
 #: walletwidget.ui:360
 #, kde-format
 msgid "&Save"
-msgstr ""
-
-#, fuzzy
-#~| msgid "Disconnec&t"
-#~ msgid "Disconnect"
-#~ msgstr "&Uzish"
-
-#~ msgid "Disconnec&t"
-#~ msgstr "&Uzish"
-
-#, fuzzy
-#~| msgid "Hide &Contents"
-#~ msgid "Contents"
-#~ msgstr "Tarkibini &bekitish"
-
-#, fuzzy
-#~| msgid "&Merge Wallet..."
-#~ msgid "&Import a wallet..."
-#~ msgstr "Qopchiqni &birlashtirish"
-
-#, fuzzy
-#~| msgid "Unable to access XML file '<b>%1</b>'."
-#~ msgid "Unable to create temporary file for downloading '<b>%1</b>'."
-#~ msgstr "'<b>%1</b>' XML fayliga murojaat qilib boʻlmadi."
-
-#~ msgid "Unable to access wallet '<b>%1</b>'."
-#~ msgstr "'<b>%1</b>' qopchigʻiga murojaat qilib boʻlmadi."
-
-#~ msgid "Show window on startup"
-#~ msgstr "Ishga tushganda oynani koʻrsatish"
-
-#, fuzzy
-#~| msgid "New Wallet"
-#~ msgid "Open Wallet..."
-#~ msgstr "Yangi qopchiq"
-
-#~ msgid "Error opening XML file '<b>%1</b>' for input."
-#~ msgstr "'<b>%1</b>' XML faylni ochishda xato roʻy berdi."
-
-#~ msgid "(c) 2003,2004 George Staikos"
-#~ msgstr "(C) 2003,2004 Jorj Staykos (George Staikos)"
-
-#~ msgid "&Export..."
-#~ msgstr "&Eksport qilish"
-
-#, fuzzy
-#~| msgid "Change &Password..."
-#~ msgid "Change password..."
-#~ msgstr "&Maxfiy soʻzni oʻzgartirish"
-
-#~ msgid "That wallet file already exists.  You cannot overwrite wallets."
-#~ msgstr "Qopchiq fayli allaqachon mavjud. Uni almashtirish mumkin emas."
-
-#~ msgid ""
-#~ "This wallet was forced closed.  You must reopen it to continue working "
-#~ "with it."
-#~ msgstr ""
-#~ "Ushbu qopchiq yopib qoʻyilgan. U bilan ishni davom ettirish uchun ochish "
-#~ "uni qaytadan ochish kerak."
-
-#~ msgid "Please choose a name that contains only alphanumeric characters:"
-#~ msgstr "Nom kiritishda faqat harf va raqamlardan foydalaning:"
-
-#, fuzzy
-#~ msgid "The file '%1' already exists. Would you like to overwrite this file?"
-#~ msgstr "'%1' nomli maʼlumot allaqachon mavjud. Davom etishni istaysizmi?"
+msgstr "&Saqlaş"
