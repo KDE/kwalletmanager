@@ -56,7 +56,7 @@ msgstr "Aizvēršanas uzvedība"
 #: ui/main.qml:72
 #, kde-format
 msgid "Close wallet when unused for:"
-msgstr "Aizvērt maku, kad tas netiek izmantots:"
+msgstr "Aizvērt maku, ja tas netiek izmantots ilgāk par:"
 
 #: ui/main.qml:88
 #, kde-format
@@ -103,7 +103,7 @@ msgstr "Maku pārvaldnieks"
 #: ui/main.qml:209
 #, kde-format
 msgid "Show icon in system tray"
-msgstr "Rādīt ikonu sistēmas ikonu joslā"
+msgstr "Rādīt ikonu sistēmas joslā"
 
 #: ui/main.qml:222
 #, kde-format

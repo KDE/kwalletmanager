@@ -41,7 +41,7 @@ msgstr "Ieraksts ar nosaukumu „%1“ jau pastāv. Vai vēlaties turpināt?"
 #: allyourbase.cpp:240
 #, kde-format
 msgid "A folder by the name '%1' already exists.  What would you like to do?"
-msgstr "Mape ar nosaukumu „%1“ jau pastāv. Vai vēlaties turpināt?"
+msgstr "Mape ar nosaukumu „%1“ jau pastāv. Ko vēlaties darīt?"
 
 #: allyourbase.cpp:243
 #, kde-format
@@ -185,7 +185,7 @@ msgstr "Vai tiešām vēlaties dzēst maka mapi „%1“?"
 #: kwalleteditor.cpp:411
 #, kde-format
 msgid "Error deleting folder."
-msgstr "Kļūda dzēšot mapi."
+msgstr "Kļūda, dzēšot mapi."
 
 #: kwalleteditor.cpp:430
 #, kde-format
@@ -195,7 +195,7 @@ msgstr "Jauna mape"
 #: kwalleteditor.cpp:430
 #, kde-format
 msgid "Please choose a name for the new folder:"
-msgstr "Izvēlaties jaunās mapes nosaukumu:"
+msgstr "Izvēlieties jaunās mapes nosaukumu:"
 
 #: kwalleteditor.cpp:438
 #, kde-format
@@ -417,7 +417,7 @@ msgstr "Izveidot jaunu maku"
 #: kwalletmanager.cpp:354
 #, kde-format
 msgid "Sorry, that wallet already exists. Try a new name?"
-msgstr "Šāds maks jau tiek lietots. Vai mēģināt jaunu nosaukumu?"
+msgstr "Šāds maks jau pastāv. Vai mēģināt citu nosaukumu?"
 
 #: kwalletmanager.cpp:356
 #, kde-format
@@ -432,7 +432,7 @@ msgstr "Vai tiešām vēlaties dzēst maku „%1“?"
 #: kwalletmanager.cpp:388
 #, kde-format
 msgid "Unable to delete the wallet. Error code was %1."
-msgstr "Nevar dzēst maku. Kļūda kods ir %1."
+msgstr "Nevar dzēst maku. Kļūdas kods ir %1."
 
 #: kwalletmanager.cpp:435
 #, kde-format
@@ -447,7 +447,7 @@ msgstr "„Tar“ arhīvs (*.tar)"
 #: kwalletmanager.cpp:442
 #, kde-format
 msgid "Failed to open file for writing"
-msgstr "Neizdevās atvērt saiti rakstīšanai"
+msgstr "Neizdevās atvērt datni rakstīšanai"
 
 #: kwalletmanager.cpp:453
 #, kde-format
@@ -641,7 +641,7 @@ msgstr "KSqueezedTextLabel"
 #: walletcontrolwidget.ui:54
 #, kde-format
 msgid "Open..."
-msgstr "&Atvērt..."
+msgstr "Atvērt..."
 
 #. i18n: ectx: property (text), widget (QPushButton, _changePassword)
 #: walletcontrolwidget.ui:61
