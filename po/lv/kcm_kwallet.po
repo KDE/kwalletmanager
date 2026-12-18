@@ -2,7 +2,7 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Rihards Prieditis <RPrieditis@inbox.lv>, 2007.
+# SPDX-FileCopyrightText: 2007, 2026 Rihards Priedītis <rprieditis@gmail.com>
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
@@ -12,8 +12,8 @@ msgstr ""
 "Project-Id-Version: kcmkwallet\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-09 00:54+0000\n"
-"PO-Revision-Date: 2026-11-23 14:02+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -114,12 +114,12 @@ msgstr "Slēpt sistēmas joslas ikonu, aizverot pēdējo maku"
 #, kde-format
 msgctxt "@title:group"
 msgid "Secret Service"
-msgstr "Slepenais serviss"
+msgstr "„Secret Service“"
 
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr "Izmantot „KWallet“ slepenā servisa saskarnei"
+msgstr "Izmantot „KWallet“ kā „Secret Service“ saskarni"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

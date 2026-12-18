@@ -2,7 +2,7 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Rihards Prieditis <RPrieditis@inbox.lv>, 2007.
+# SPDX-FileCopyrightText: 2007, 2026 Rihards Priedītis <rprieditis@gmail.com>
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
@@ -12,8 +12,8 @@ msgstr ""
 "Project-Id-Version: kwalletmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-31 00:55+0000\n"
-"PO-Revision-Date: 2026-11-23 14:04+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,7 +31,7 @@ msgstr "Rihards Priedītis, Toms Trasūns"
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "RPrieditis@inbox.lv, toms.trasuns@posteo.net"
+msgstr "rprieditis@gmail.com, toms.trasuns@posteo.net"
 
 #: allyourbase.cpp:215
 #, kde-format
@@ -46,7 +46,7 @@ msgstr "Mape ar nosaukumu „%1“ jau pastāv. Ko vēlaties darīt?"
 #: allyourbase.cpp:243
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: allyourbase.cpp:349
 #, kde-format
@@ -76,13 +76,13 @@ msgstr ""
 #: kbetterthankdialogbase.ui:43
 #, kde-format
 msgid "&Replace"
-msgstr "&Aizvietot"
+msgstr "&Aizstāt"
 
 #. i18n: ectx: property (text), widget (QPushButton, _allowAlways)
 #: kbetterthankdialogbase.ui:53
 #, kde-format
 msgid "Replace &All"
-msgstr "Aizvietot &visu"
+msgstr "Aizstāt &visu"
 
 #. i18n: ectx: property (text), widget (QPushButton, _deny)
 #: kbetterthankdialogbase.ui:60
@@ -302,7 +302,7 @@ msgid ""
 "Folder '<b>%1</b>' already contains an entry '<b>%2</b>'.  Do you wish to "
 "replace it?"
 msgstr ""
-"Mape „<b>%1</b>“ jau satur ierakstu „<b>%2</b>“. Vai vēlaties to aizvietot?"
+"Mape „<b>%1</b>“ jau satur ierakstu „<b>%2</b>“. Vai vēlaties to aizstāt?"
 
 #: kwalleteditor.cpp:1147
 #, kde-format
