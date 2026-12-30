@@ -45,7 +45,7 @@ msgstr "KDE hamyon subtizimini yoqiş"
 #, kde-format
 msgctxt "@title:group"
 msgid "Close Behavior"
-msgstr "Xatti-harakatni yopiş"
+msgstr "Yopiliş xatti-harakati"
 
 #: ui/main.qml:72
 #, kde-format
@@ -85,7 +85,7 @@ msgstr "Yangi…"
 #: ui/main.qml:146
 #, kde-format
 msgid "Use different default wallet for local passwords"
-msgstr "Mahalliy parollar uçun turli xil standart hamyonlardan foydalaning"
+msgstr "Mahalliy parollar uçun boşqa standart hamyondan foydalaniş"
 
 #: ui/main.qml:204
 #, kde-format
@@ -96,12 +96,12 @@ msgstr "Hamyon boşqaruvçisi"
 #: ui/main.qml:209
 #, kde-format
 msgid "Show icon in system tray"
-msgstr "Tizim tregasida ikonani körsating"
+msgstr "Tizim treyida ikonani körsating"
 
 #: ui/main.qml:222
 #, kde-format
 msgid "Hide system tray icon when last wallet closes"
-msgstr "Oxirgi hamyon yopilganda tizim tregidagi ikonani yaşiring"
+msgstr "Oxirgi hamyon yopilganda tizim treyidagi ikonani yaşiring"
 
 #: ui/main.qml:236
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "Maxfiy xizmat"
 #: ui/main.qml:240
 #, kde-format
 msgid "Use KWallet for Secret Service Interface"
-msgstr "Maxfiy xizmat interfeysi uçun KWallet-dan foydalaning"
+msgstr "Maxfiy xizmat interfeysi uçun KWalletdan foydalaning"
 
 #: ui/NewWalletDialog.qml:12
 #, kde-format

@@ -115,7 +115,7 @@ msgstr "Ji&ldni öçiriş"
 #: kwalleteditor.cpp:219
 #, kde-format
 msgid "&Import XML..."
-msgstr "XML'ni &import qiliş"
+msgstr "XMLni &import qiliş..."
 
 #: kwalleteditor.cpp:223
 #, kde-format
@@ -304,7 +304,7 @@ msgstr ""
 #: kwalleteditor.cpp:1147
 #, kde-format
 msgid "Unable to store to '<b>%1</b>'."
-msgstr "'<b>%1</b>' hamyoniga murojaat qilib bölmadi."
+msgstr "'<b>%1</b>' ga saqlab bölmadi."
 
 #: kwalletmanager.cpp:63
 #, kde-format
@@ -313,7 +313,7 @@ msgid ""
 "the KWalletManager will quit as it cannot work without reading the wallets."
 msgstr ""
 "KDE Wallet tizimi yoqilmagan. Uni yoqişimni xohlaysizmi? Agar yöq bölsa, "
-"walletlarni öqimasdan işlay olmasligi sababli KWalletManager çiqib ketadi."
+"hamyonlarni öqimasdan işlay olmasligi sababli KWalletManager çiqib ketadi."
 
 #: kwalletmanager.cpp:92 kwalletmanager.cpp:99 kwalletmanager.cpp:226
 #: kwalletmanager.cpp:291
@@ -339,7 +339,7 @@ msgstr "&Yangi hamyon..."
 #: kwalletmanager.cpp:150
 #, kde-format
 msgid "&Delete Wallet..."
-msgstr "&Hamyonni öçiriş"
+msgstr "&Hamyonni öçiriş..."
 
 #: kwalletmanager.cpp:155
 #, kde-format
@@ -354,7 +354,7 @@ msgstr "&Şifrlangan import"
 #: kwalletmanager.cpp:165
 #, kde-format
 msgid "Configure &Wallet..."
-msgstr "Hamyonni &moslaş"
+msgstr "Hamyonni &moslaş..."
 
 #: kwalletmanager.cpp:173
 #, kde-format
@@ -388,7 +388,7 @@ msgstr "Hamyonni majburiy yopib bölmadi. Xato kodi: %1."
 #: kwalletmanager.cpp:283
 #, kde-format
 msgid "Error opening wallet %1."
-msgstr "'%1' qopçiğini oçişda xato röy berdi."
+msgstr "'%1' hamyonini oçişda xato röy berdi."
 
 #: kwalletmanager.cpp:320
 #, kde-format
@@ -425,12 +425,12 @@ msgstr "Urinib köriş"
 #: kwalletmanager.cpp:382
 #, kde-format
 msgid "Are you sure you wish to delete the wallet '%1'?"
-msgstr "Rostdan '%1' qopçiğini öçirişni istaysizmi?"
+msgstr "Rostdan '%1' hamyonini öçirişni istaysizmi?"
 
 #: kwalletmanager.cpp:388
 #, kde-format
 msgid "Unable to delete the wallet. Error code was %1."
-msgstr "Kopçiqni öçirib bölmadi. Xato kodi: %1."
+msgstr "Hamyonni öçirib bölmadi. Xato kodi: %1."
 
 #: kwalletmanager.cpp:435
 #, kde-format
@@ -455,7 +455,7 @@ msgstr "Faylni tanlaş"
 #: kwalletmanager.cpp:463
 #, kde-format
 msgid "Failed to open file"
-msgstr "Fayllarni oçiş muvaffaqiyatsiz böldi"
+msgstr "Faylni oçiş muvaffaqiyatsiz böldi"
 
 #: kwalletmanager.cpp:475
 #, kde-format
@@ -562,12 +562,12 @@ msgstr "Sobiq texnik qöllab-quvvatlovçi, foydalanuvçi interfeysini qayta işl
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Staikos"
-msgstr "(C) 2004, Jorj Staykos (George Staikos)"
+msgstr "George Staikos"
 
 #: main.cpp:35
 #, kde-format
 msgid "Original author and former maintainer"
-msgstr "Muallif va taʼminlovçi"
+msgstr "Asl muallif va sobiq taʼminlovçi"
 
 #: main.cpp:36
 #, kde-format
@@ -578,7 +578,7 @@ msgstr "Maykl Lyupold"
 #: main.cpp:36
 #, kde-format
 msgid "Developer and former maintainer"
-msgstr "Muallif va taʼminlovçi"
+msgstr "Dasturçi va sobiq taʼminlovçi"
 
 #: main.cpp:37
 #, kde-format
